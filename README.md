@@ -1,2 +1,2 @@
 # DSA
-pattens for reference 
+patterns for reference 
